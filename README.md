@@ -80,14 +80,14 @@ SilentFail/
 
 ### Backend Setup
 
-Open a terminal in the project directory and run:
+Open the first terminal in VS Code and execute these commands separately:
 
 ```bash
 cd server
 npm install
 ```
 
-Create a `.env` file inside the `server` folder with the following variables:
+Create a `.env` file inside the `server` folder:
 
 ```env
 PORT=5000
@@ -95,21 +95,19 @@ MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_long_random_secret
 ```
 
-Replace the placeholder values with your own MongoDB connection string and a strong JWT secret.
+Replace the placeholder values with your own credentials. Never upload your actual `.env` file to GitHub.
 
-Start the backend server:
+Start the backend:
 
 ```bash
 node index.js
 ```
 
-The backend runs on:
-
-`http://localhost:5000`
+Backend URL: `http://localhost:5000`
 
 ### Frontend Setup
 
-Open a second terminal in the project directory and run:
+Open a second terminal in VS Code and execute:
 
 ```bash
 cd client
@@ -120,6 +118,10 @@ npm run dev
 Open the local URL displayed by Vite, usually:
 
 `http://localhost:5173`
+
+---
+
+
 
 ## 6. API Endpoints
 
