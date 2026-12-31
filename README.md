@@ -22,14 +22,14 @@ If a job does not send a check-in within its configured interval, SilentFail mar
 
 ## 3. Technology Stack
 
-**Frontend**
+### Frontend
 - React.js
 - JavaScript
 - HTML
 - CSS
 - Vite
 
-**Backend**
+### Backend
 - Node.js
 - Express.js
 - MongoDB
@@ -37,7 +37,7 @@ If a job does not send a check-in within its configured interval, SilentFail mar
 - JWT
 - bcryptjs
 
-**Development Tools**
+### Development Tools
 - Visual Studio Code
 - Git and GitHub
 - CodeZero VS Code extension
@@ -66,26 +66,28 @@ SilentFail/
 │   ├── index.js
 │   └── test-flow.js
 │
-└── .gitignore
+├── .gitignore
+└── README.md
 ```
 
 ## 5. Installation and Setup
 
 ### Prerequisites
+
 - Node.js and npm
 - MongoDB Atlas account
 - Git
 
 ### Backend Setup
 
-Open a terminal and run:
+Open a terminal in the project directory and run:
 
 ```bash
 cd server
 npm install
 ```
 
-Create a `.env` file inside the `server` folder:
+Create a `.env` file inside the `server` folder with the following variables:
 
 ```env
 PORT=5000
@@ -93,17 +95,21 @@ MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_long_random_secret
 ```
 
-Start the backend:
+Replace the placeholder values with your own MongoDB connection string and a strong JWT secret.
+
+Start the backend server:
 
 ```bash
 node index.js
 ```
 
-The backend runs on `http://localhost:5000`.
+The backend runs on:
+
+`http://localhost:5000`
 
 ### Frontend Setup
 
-Open another terminal:
+Open a second terminal in the project directory and run:
 
 ```bash
 cd client
@@ -164,7 +170,7 @@ The following five development tasks were reviewed:
 4. React frontend and API integration review.
 5. Testing strategy and debugging review.
 
-The reviews identified potential improvements involving validation, authentication security, API error handling, and automated testing. The reviews were analysis tasks; they did not automatically modify project files.
+The reviews identified potential improvements involving validation, authentication security, API error handling, and automated testing. These were analysis tasks and did not automatically modify project files.
 
 ## 10. Current Limitations and Future Improvements
 
